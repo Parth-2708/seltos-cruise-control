@@ -1,0 +1,7 @@
+Test,Peak_kmh,TimeTo98_s,Settle_s,PeakAccel_ms2,MaxForce_N,HillLow_kmh
+No anti-windup,110.2,5.36,19.44,2.85,4588.34,97.84
+Anti-windup,100.87,6.36,6.34,2.85,4588.34,97.84
+Anti-windup + ramp,103.47,8.1,16.8,1.68,3046.37,97.84
+Car 20% heavier,101.08,7.54,7.52,2.36,4594.38,97.48
+Air drag 20% higher,100.72,6.54,6.52,2.83,4591.42,97.85
+Air drag 20% lower,101.02,6.2,6.18,2.87,4585.27,97.83
