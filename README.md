@@ -84,4 +84,4 @@ Run the same controller on an Arduino with a DC motor and an encoder.
 
 ---
 
-Parth, B.Tech Mechanical Engineering (3rd year), IIT Jammu. Built with guidance from an AI assistant (Claude).
+Parth Sehgal, B.Tech Mechanical Engineering (3rd year), IIT Jammu. Built with guidance from an AI assistant (Claude).
