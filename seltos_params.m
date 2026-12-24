@@ -3,7 +3,7 @@ m       = 1500;            % kg: ~1350 kerb (assumed, use RC value) + 150 kg peo
 rho     = 1.2;             
 % air density [kg/m^3] 
 Cd      = 0.412;           % effective value, fitted to EPA road-load data
-A       = 2.45;            % frontal area [m^2], about 2.54
+A       = 2.45;            % frontal area [m^2]
 Crr     = 0.0098;          % effective value, fitted to EPA road-load data
 g       = 9.81;            % [m/s^2]
 P_wheel = 76e3;            % max power at wheels [W]: 115 PS x ~0.9
